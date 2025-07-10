@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunset Zero</title>
+  <meta name="description" content="Race a hovercraft along an endless sky road, from sunset into night.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2333235e'/%3E%3Ccircle cx='16' cy='18' r='8' fill='%23ff9e5c'/%3E%3Cpath d='M0 20h32v12H0z' fill='%231b1438'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="3D view of the road"></canvas>
+
+  <div id="hud" hidden>
+    <div class="score">
+      <div id="distance">0 m</div>
+      <div id="best">Best 0 m</div>
+    </div>
+    <div class="drive">
+      <span id="speed">0 km/h</span>
+      <div id="boost" role="meter" aria-label="Boost" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><div id="boost-fill"></div></div>
+      <span>Boost</span>
+    </div>
+  </div>
+
+  <main id="menu">
+    <h1 id="title">Sunset Zero</h1>
+    <p id="message">Stay on the sky road until the stars come out. Dodge traffic, avoid the gaps, and collect orbs for boost.</p>
+    <button id="start" type="button">Start</button>
+    <dl>
+      <div><dt><kbd>A</kbd> <kbd>D</kbd> or <kbd>←</kbd> <kbd>→</kbd></dt><dd>Steer</dd></div>
+      <div><dt><kbd>Space</kbd></dt><dd>Boost</dd></div>
+      <div><dt><kbd>C</kbd></dt><dd>Change camera</dd></div>
+      <div><dt><kbd>V</kbd></dt><dd>Wireframe</dd></div>
+      <div><dt><kbd>F</kbd></dt><dd>Flat or smooth shading</dd></div>
+      <div><dt><kbd>M</kbd></dt><dd>Sound on or off</dd></div>
+      <div><dt><kbd>P</kbd></dt><dd>Pause</dd></div>
+    </dl>
+  </main>
+
+  <div id="corner">
+    <button id="sound" type="button">Sound on</button>
+    <div id="view-label" role="status"></div>
+  </div>
+
+  <script src="js/math.js"></script>
+  <script src="js/shaders.js"></script>
+  <script src="js/meshes.js"></script>
+  <script src="js/road.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
