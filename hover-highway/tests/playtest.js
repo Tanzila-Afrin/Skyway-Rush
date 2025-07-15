@@ -62,8 +62,8 @@ for (let i = 0; i < 60; i++) game.step();
 assert(game.boost > low);
 console.log('boost drains and orbs refill it');
 
-assert(Number(store['sunset-zero-best']) > 0);
-assert.equal(new Game().best, Number(store['sunset-zero-best']));
+assert(Number(store['hover-highway-best']) > 0);
+assert.equal(new Game().best, Number(store['hover-highway-best']));
 game.start(5);
 assert(game.s === 0 && game.boost === 0.5 && game.drop === 0 && game.sparks.length === 0 && Math.abs(game.x) < HALF_WIDTH);
 console.log('best distance is saved and restart resets the run');

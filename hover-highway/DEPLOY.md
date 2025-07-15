@@ -1,4 +1,4 @@
-# Deploy Sunset Zero to Vercel
+# Deploy Hover Highway to Vercel
 
 This puts the game online from your own computer. You don't need GitHub.
 
@@ -12,7 +12,7 @@ You need:
 In PowerShell:
 
 ```powershell
-cd D:\GitHub\minimal-3d-games\sunset-zero
+cd D:\GitHub\hover-highway\hover-highway
 ```
 
 If the project is somewhere else on your computer, use that path. The folder must be the one that contains `index.html`.
@@ -38,7 +38,7 @@ Answer the questions like this. The wording can change between versions.
 | Set up and deploy this folder? | `y` |
 | Which scope? | Your own account |
 | Link to an existing project? | `n` |
-| Project name? | `sunset-zero` |
+| Project name? | `hover-highway` |
 | Which directory is your code in? | Press Enter (`./`) |
 | Change the build or project settings? | `n` |
 
@@ -46,7 +46,7 @@ If it asks for a framework, choose **Other**. There is no build command.
 
 ## 4. Check the link
 
-Open the address it prints, such as `https://sunset-zero.vercel.app`. The name may have extra letters if it is already taken.
+Open the address it prints, such as `https://hover-highway.vercel.app`. The name may have extra letters if it is already taken.
 
 Try it in a private window to make sure other people can open it without logging in.
 
@@ -63,9 +63,9 @@ npx vercel --prod
 | Problem | Fix |
 |---|---|
 | "Running scripts is disabled on this system" | Use `npx.cmd` instead of `npx` |
-| The page shows 404 | The wrong folder was deployed. Go back to step 1, or set **Root Directory** to `sunset-zero` in the project settings on Vercel |
+| The page shows 404 | The outer `hover-highway` folder was deployed instead of the inner one. Go back to step 1, or set **Root Directory** to `hover-highway` in the project settings on Vercel |
 | Visitors see a Vercel login page | Share the short production address. If it still happens, check **Settings > Deployment Protection** |
-| "Git author must have access to the team" | The Git commits belong to someone outside your Vercel account. Copy the `sunset-zero` folder to a place outside the Git repo, such as your Desktop, and deploy from there |
+| "Git author must have access to the team" | The Git commits belong to someone outside your Vercel account. Copy the inner `hover-highway` folder (the one with `index.html`) to a place outside the Git repo, such as your Desktop, and deploy from there |
 | The old version still shows | Reload with Ctrl + Shift + R |
 
 ## Good to know

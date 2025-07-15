@@ -1,7 +1,7 @@
 // All sound is generated here with the Web Audio API. No audio files are loaded.
 // Every sound goes through one master volume, which the on/off button controls.
 
-const SOUND_KEY = 'sunset-zero-sound';
+const SOUND_KEY = 'hover-highway-sound';
 const MASTER_VOLUME = 0.5;
 
 class Sound {

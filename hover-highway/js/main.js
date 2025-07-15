@@ -125,8 +125,8 @@ function runApp() {
   describeSound();
   requestAnimationFrame(frame);
 
-  // For demos, from the browser console: SunsetZero.setTime(1) jumps to night.
-  window.SunsetZero = {
+  // For demos, from the browser console: HoverHighway.setTime(1) jumps to night.
+  window.HoverHighway = {
     game,
     renderer,
     sound,
@@ -139,6 +139,6 @@ try {
   runApp();
 } catch (error) {
   console.error(error);
-  showMenu('Sunset Zero', 'This game needs WebGL2. Try a current version of Chrome, Edge or Firefox with graphics acceleration on.', 'Unavailable');
+  showMenu('Hover Highway', 'This game needs WebGL2. Try a current version of Chrome, Edge or Firefox with graphics acceleration on.', 'Unavailable');
   page.start.disabled = true;
 }

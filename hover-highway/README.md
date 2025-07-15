@@ -1,6 +1,6 @@
-# Sunset Zero
+# Hover Highway
 
-![Sunset Zero: a hovercraft on a sky road as sunset turns to night](docs/banner.svg)
+![Hover Highway: a hovercraft on a sky road as sunset turns to night](docs/banner.svg)
 
 A small 3D game for a computer graphics course. You race a hovercraft along an endless road in the sky while the sun sets and night falls.
 
@@ -67,7 +67,7 @@ The game is made for a keyboard. There are no touch controls.
 
 ## Demo tip
 
-Full night takes two minutes to arrive. To show it straight away, start a run, open the browser console and enter `SunsetZero.setTime(1)`. The game pauses when you click into the console, so press Resume afterwards. Use `0` for sunset and `0.5` for dusk. A new run goes back to normal.
+Full night takes two minutes to arrive. To show it straight away, start a run, open the browser console and enter `HoverHighway.setTime(1)`. The game pauses when you click into the console, so press Resume afterwards. Use `0` for sunset and `0.5` for dusk. A new run goes back to normal.
 
 ## Put it online
 

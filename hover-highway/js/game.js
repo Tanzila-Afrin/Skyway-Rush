@@ -3,7 +3,7 @@
 const STEP = 1 / 120;         // fixed time step, so speed never depends on frame rate
 const NIGHTFALL = 120;        // seconds from sunset to full night
 const HOVER = 0.95;
-const BEST_KEY = 'sunset-zero-best';
+const BEST_KEY = 'hover-highway-best';
 
 class Game {
   constructor() {
