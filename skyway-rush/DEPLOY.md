@@ -12,7 +12,7 @@ You need:
 In PowerShell:
 
 ```powershell
-cd D:\GitHub\hover-highway\hover-highway
+cd D:\GitHub\Skyway-Rush\skyway-rush
 ```
 
 If the project is somewhere else on your computer, use that path. The folder must be the one that contains `index.html`.
@@ -63,9 +63,9 @@ npx vercel --prod
 | Problem | Fix |
 |---|---|
 | "Running scripts is disabled on this system" | Use `npx.cmd` instead of `npx` |
-| The page shows 404 | The outer `hover-highway` folder was deployed instead of the inner one. Go back to step 1, or set **Root Directory** to `hover-highway` in the project settings on Vercel |
+| The page shows 404 | The repository folder was deployed instead of the game folder. Go back to step 1, or set **Root Directory** to `skyway-rush` in the project settings on Vercel |
 | Visitors see a Vercel login page | Share the short production address. If it still happens, check **Settings > Deployment Protection** |
-| "Git author must have access to the team" | The Git commits belong to someone outside your Vercel account. Copy the inner `hover-highway` folder (the one with `index.html`) to a place outside the Git repo, such as your Desktop, and deploy from there |
+| "Git author must have access to the team" | The Git commits belong to someone outside your Vercel account. Copy the inner `skyway-rush` folder (the one with `index.html`) to a place outside the Git repo, such as your Desktop, and deploy from there |
 | The old version still shows | Reload with Ctrl + Shift + R |
 
 ## Good to know
