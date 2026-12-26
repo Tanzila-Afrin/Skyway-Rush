@@ -125,8 +125,8 @@ function runApp() {
   describeSound();
   requestAnimationFrame(frame);
 
-  // For demos, from the browser console: HoverHighway.setTime(1) jumps to night.
-  window.HoverHighway = {
+  // For demos, from the browser console: SkywayRush.setTime(1) jumps to night.
+  window.SkywayRush = {
     game,
     renderer,
     sound,
@@ -139,6 +139,6 @@ try {
   runApp();
 } catch (error) {
   console.error(error);
-  showMenu('Hover Highway', 'This game needs WebGL2. Try a current version of Chrome, Edge or Firefox with graphics acceleration on.', 'Unavailable');
+  showMenu('Skyway Rush', 'This game needs WebGL2. Try a current version of Chrome, Edge or Firefox with graphics acceleration on.', 'Unavailable');
   page.start.disabled = true;
 }

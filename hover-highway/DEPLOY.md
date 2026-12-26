@@ -1,4 +1,4 @@
-# Deploy Hover Highway to Vercel
+# Deploy Skyway Rush to Vercel
 
 This puts the game online from your own computer. You don't need GitHub.
 
@@ -38,7 +38,7 @@ Answer the questions like this. The wording can change between versions.
 | Set up and deploy this folder? | `y` |
 | Which scope? | Your own account |
 | Link to an existing project? | `n` |
-| Project name? | `hover-highway` |
+| Project name? | `skyway-rush` |
 | Which directory is your code in? | Press Enter (`./`) |
 | Change the build or project settings? | `n` |
 
@@ -46,7 +46,7 @@ If it asks for a framework, choose **Other**. There is no build command.
 
 ## 4. Check the link
 
-Open the address it prints, such as `https://hover-highway.vercel.app`. The name may have extra letters if it is already taken.
+Open the address it prints, such as `https://skyway-rush.vercel.app`. The name may have extra letters if it is already taken.
 
 Try it in a private window to make sure other people can open it without logging in.
 
