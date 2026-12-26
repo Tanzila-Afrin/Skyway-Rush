@@ -1,6 +1,6 @@
 # Skyway Rush
 
-![Skyway Rush: a hovercraft on a sky road as sunset turns to night](docs/banner.svg)
+![Skyway Rush: a hovercraft on a sky road as sunset turns to night](skyway-rush/docs/banner.svg)
 
 A small 3D game for a computer graphics course. You race a hovercraft along an endless road in the sky while the sun sets and night falls.
 
@@ -8,15 +8,15 @@ It uses plain WebGL2, HTML, CSS and JavaScript. The game needs no libraries or b
 
 ## Gameplay
 
-![Gameplay: the hovercraft dodges traffic, collects orbs and boosts as night falls](docs/gameplay.webp)
+![Gameplay: the hovercraft dodges traffic, collects orbs and boosts as night falls](skyway-rush/docs/gameplay.webp)
 
 Recorded from the game with the test robot driving. The sunset is sped up to fit the clip; in the game it takes two minutes.
 
 ## Run it
 
-Open `index.html` in a current version of Chrome, Edge or Firefox.
+Open `skyway-rush/index.html` in a current version of Chrome, Edge or Firefox.
 
-If you prefer a local server, run this in the folder and open http://localhost:8000:
+If you prefer a local server, run this from the repository root and open http://localhost:8000/skyway-rush/:
 
 ```
 python -m http.server 8000
@@ -41,22 +41,22 @@ The game is made for a keyboard. There are no touch controls.
 
 | Topic | File | Look for |
 |---|---|---|
-| Matrices: translate, rotate, scale | `js/math.js` | `M4` |
-| Perspective projection and view matrix | `js/math.js` | `perspective`, `view`, `cameraBasis` |
-| Combining transforms (lean, slope, heading) | `js/render.js` | `onRoad`, `pose` |
-| Building 3D models and vertex normals | `js/meshes.js` | `rounded`, `loft` |
-| Procedural geometry (the road) | `js/render.js` | `buildRoad` |
-| Ambient, diffuse and specular light | `js/shaders.js` | `blinnPhong` |
-| Spotlights (headlights) | `js/shaders.js` | `cone`, `falloff` |
-| Flat and smooth shading | `js/shaders.js` | `faceNormal` |
-| Fog | `js/shaders.js` | `uFogRange` |
-| Sky, sun, stars and clouds | `js/shaders.js` | `sky` |
-| Additive blending and billboards | `js/render.js` | `drawGlows` |
-| Depth testing and draw order | `js/render.js` | `draw`, `drawGlows` |
+| Matrices: translate, rotate, scale | [skyway-rush/js/math.js](skyway-rush/js/math.js) | `M4` |
+| Perspective projection and view matrix | [skyway-rush/js/math.js](skyway-rush/js/math.js) | `perspective`, `view`, `cameraBasis` |
+| Combining transforms (lean, slope, heading) | [skyway-rush/js/render.js](skyway-rush/js/render.js) | `onRoad`, `pose` |
+| Building 3D models and vertex normals | [skyway-rush/js/meshes.js](skyway-rush/js/meshes.js) | `rounded`, `loft` |
+| Procedural geometry (the road) | [skyway-rush/js/render.js](skyway-rush/js/render.js) | `buildRoad` |
+| Ambient, diffuse and specular light | [skyway-rush/js/shaders.js](skyway-rush/js/shaders.js) | `blinnPhong` |
+| Spotlights (headlights) | [skyway-rush/js/shaders.js](skyway-rush/js/shaders.js) | `cone`, `falloff` |
+| Flat and smooth shading | [skyway-rush/js/shaders.js](skyway-rush/js/shaders.js) | `faceNormal` |
+| Fog | [skyway-rush/js/shaders.js](skyway-rush/js/shaders.js) | `uFogRange` |
+| Sky, sun, stars and clouds | [skyway-rush/js/shaders.js](skyway-rush/js/shaders.js) | `sky` |
+| Additive blending and billboards | [skyway-rush/js/render.js](skyway-rush/js/render.js) | `drawGlows` |
+| Depth testing and draw order | [skyway-rush/js/render.js](skyway-rush/js/render.js) | `draw`, `drawGlows` |
 
 ## Sound
 
-`js/sound.js` makes every sound in code with the Web Audio API: an engine and wind that follow your speed, an orb chime, a crash and a fall. Your sound choice is remembered. The gameplay clip above has no sound.
+[`skyway-rush/js/sound.js`](skyway-rush/js/sound.js) makes every sound in code with the Web Audio API: an engine and wind that follow your speed, an orb chime, a crash and a fall. Your sound choice is remembered. The gameplay clip above has no sound.
 
 ## How the game works
 
@@ -71,12 +71,12 @@ Full night takes two minutes to arrive. To show it straight away, start a run, o
 
 ## Put it online
 
-See [DEPLOY.md](DEPLOY.md) for how to publish the game on Vercel.
+See [the deployment guide](skyway-rush/DEPLOY.md) for how to publish the game on Vercel.
 
 ## Test
 
 ```
-node tests/playtest.js
+node skyway-rush/tests/playtest.js
 ```
 
 A robot driver plays 80 runs of 12 km to check that the road is always passable, then checks collisions, boost, the saved best distance and restarting.
